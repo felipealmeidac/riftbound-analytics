@@ -1,0 +1,573 @@
+{
+  "description": "Top Nasus decklists from Riftbound tournaments (public results), used in reports/nasus-final-report.md. runes = [Calm, Mind].",
+  "decks": [
+    {
+      "name": "1st Shanghai",
+      "placement": 1,
+      "players": 128,
+      "battlefields": [
+        "Sigil of the Storm",
+        "Ripper's Bay",
+        "Rockfall Path"
+      ],
+      "runes": [
+        5,
+        7
+      ],
+      "main": {
+        "Thousand-Tailed Watcher": 3,
+        "Discipline": 3,
+        "Find Your Center": 3,
+        "Defy": 3,
+        "Ravenbloom Student": 3,
+        "Bellows Breath": 3,
+        "Temporal Breach": 3,
+        "Time Warp": 1,
+        "Steel Paws": 3,
+        "Retreat": 3,
+        "Scuttle Crab": 3,
+        "The Empyrean": 3,
+        "Life from Stone": 1,
+        "Whiteflame Protector": 1,
+        "Stupefy": 2,
+        "Back Off": 1
+      },
+      "side": {
+        "Decree of Insight": 1,
+        "Tomb-Raider Barbara": 2,
+        "Hush": 1,
+        "Not So Fast": 1,
+        "Sprite Burst": 2,
+        "Vilemaw": 1,
+        "Decree of Focus": 1,
+        "Twilight Shroud": 1
+      }
+    },
+    {
+      "name": "6th Budapest",
+      "placement": 6,
+      "players": 545,
+      "battlefields": [
+        "Forgotten Monument",
+        "Rockfall Path",
+        "Sigil of the Storm"
+      ],
+      "runes": [
+        4,
+        8
+      ],
+      "main": {
+        "Back Off": 1,
+        "Bellows Breath": 3,
+        "Charm": 1,
+        "Defy": 3,
+        "Discipline": 3,
+        "Find Your Center": 3,
+        "Life from Stone": 3,
+        "Lonely Poro": 3,
+        "Retreat": 3,
+        "Scuttle Crab": 3,
+        "Steel Paws": 3,
+        "Temporal Breach": 3,
+        "The Empyrean": 3,
+        "Thousand-Tailed Watcher": 3,
+        "Time Warp": 1
+      },
+      "side": {
+        "Decree of Insight": 2,
+        "Hush": 1,
+        "Not So Fast": 2,
+        "Tomb-Raider Barbara": 2,
+        "Twilight Shroud": 1,
+        "Unchecked Power": 1,
+        "Vilemaw": 1
+      }
+    },
+    {
+      "name": "8th Manila",
+      "placement": 8,
+      "players": 513,
+      "battlefields": [
+        "Rockfall Path",
+        "Sigil of the Storm",
+        "Targon's Peak"
+      ],
+      "runes": [
+        6,
+        6
+      ],
+      "main": {
+        "Astral Heron": 1,
+        "Back Off": 2,
+        "Bellows Breath": 2,
+        "Charm": 1,
+        "Defy": 3,
+        "Discipline": 3,
+        "En Garde": 1,
+        "Find Your Center": 3,
+        "Hush": 1,
+        "Life from Stone": 1,
+        "Lonely Poro": 2,
+        "Ravenbloom Student": 3,
+        "Scuttle Crab": 3,
+        "Stupefy": 3,
+        "Temporal Breach": 2,
+        "The Empyrean": 3,
+        "Thousand-Tailed Watcher": 3,
+        "Time Warp": 1,
+        "Tomb-Raider Barbara": 1
+      },
+      "side": {
+        "Bellows Breath": 1,
+        "Decree of Focus": 2,
+        "Decree of Insight": 2,
+        "Not So Fast": 1,
+        "Tomb-Raider Barbara": 1,
+        "Twilight Shroud": 1,
+        "Unchecked Power": 1,
+        "Vilemaw": 1
+      }
+    },
+    {
+      "name": "13th $9K",
+      "placement": 13,
+      "players": 171,
+      "battlefields": [
+        "Sigil of the Storm",
+        "Targon's Peak",
+        "Rockfall Path"
+      ],
+      "runes": [
+        6,
+        6
+      ],
+      "main": {
+        "Defy": 3,
+        "Find Your Center": 3,
+        "Discipline": 3,
+        "Ravenbloom Student": 3,
+        "Thousand-Tailed Watcher": 3,
+        "Scuttle Crab": 3,
+        "Temporal Breach": 3,
+        "The Empyrean": 3,
+        "Stupefy": 2,
+        "Bellows Breath": 2,
+        "Back Off": 2,
+        "Lonely Poro": 2,
+        "Charm": 1,
+        "En Garde": 1,
+        "Tasty Faefolk": 1,
+        "Time Warp": 1,
+        "Twilight Shroud": 1,
+        "Tomb-Raider Barbara": 1,
+        "Life from Stone": 1
+      },
+      "side": {
+        "Not So Fast": 1,
+        "Bellows Breath": 1,
+        "Sprite Queen": 1,
+        "Vilemaw": 1,
+        "Twilight Shroud": 1,
+        "Tomb-Raider Barbara": 1,
+        "Decree of Focus": 1,
+        "Decree of Insight": 1,
+        "Hush": 1,
+        "Charm": 1
+      }
+    },
+    {
+      "name": "15th Guangzhou",
+      "placement": 15,
+      "players": 128,
+      "battlefields": [
+        "Rockfall Path",
+        "Ripper's Bay",
+        "Sigil of the Storm"
+      ],
+      "runes": [
+        5,
+        7
+      ],
+      "main": {
+        "Scuttle Crab": 2,
+        "Thousand-Tailed Watcher": 3,
+        "Ravenbloom Student": 3,
+        "Back Off": 1,
+        "Defy": 3,
+        "Find Your Center": 3,
+        "Discipline": 3,
+        "Stupefy": 3,
+        "Time Warp": 1,
+        "Charm": 1,
+        "Bellows Breath": 3,
+        "Temporal Breach": 2,
+        "Steel Paws": 3,
+        "Retreat": 3,
+        "The Empyrean": 2,
+        "Tasty Faefolk": 1,
+        "Lecturing Yordle": 1,
+        "Astral Heron": 1
+      },
+      "side": {
+        "Tomb-Raider Barbara": 2,
+        "Not So Fast": 1,
+        "Decree of Insight": 2,
+        "Hush": 1,
+        "Vilemaw": 1,
+        "Twilight Shroud": 1,
+        "Siphoning Strike": 1,
+        "Singularity": 1
+      }
+    },
+    {
+      "name": "16th Shanghai",
+      "placement": 16,
+      "players": 128,
+      "battlefields": [
+        "Rockfall Path",
+        "Ruined Monastery",
+        "Ripper's Bay"
+      ],
+      "runes": [
+        5,
+        7
+      ],
+      "main": {
+        "Steel Paws": 3,
+        "Scuttle Crab": 3,
+        "Ravenbloom Student": 3,
+        "Tomb-Raider Barbara": 1,
+        "Thousand-Tailed Watcher": 3,
+        "The Empyrean": 3,
+        "Retreat": 3,
+        "Life from Stone": 1,
+        "Find Your Center": 3,
+        "Stupefy": 3,
+        "Discipline": 3,
+        "Defy": 3,
+        "Bellows Breath": 3,
+        "Temporal Breach": 3,
+        "Time Warp": 1
+      },
+      "side": {
+        "Tomb-Raider Barbara": 1,
+        "Twilight Shroud": 2,
+        "Decree of Focus": 1,
+        "Unchecked Power": 1,
+        "Hush": 1,
+        "Whiteflame Protector": 1,
+        "Back Off": 1,
+        "Pickpocket": 1,
+        "Sprite Burst": 1
+      }
+    },
+    {
+      "name": "17th Budapest",
+      "placement": 17,
+      "players": 545,
+      "battlefields": [
+        "Forgotten Monument",
+        "Rockfall Path",
+        "Sigil of the Storm"
+      ],
+      "runes": [
+        5,
+        7
+      ],
+      "main": {
+        "Back Off": 1,
+        "Bellows Breath": 3,
+        "Defy": 3,
+        "Discipline": 3,
+        "Find Your Center": 3,
+        "Life from Stone": 3,
+        "Lonely Poro": 3,
+        "Retreat": 3,
+        "Scuttle Crab": 3,
+        "Steel Paws": 3,
+        "Temporal Breach": 3,
+        "The Empyrean": 3,
+        "Thousand-Tailed Watcher": 3,
+        "Time Warp": 1,
+        "Tomb-Raider Barbara": 1
+      },
+      "side": {
+        "Charm": 1,
+        "Decree of Focus": 1,
+        "Decree of Insight": 1,
+        "Hush": 1,
+        "Not So Fast": 1,
+        "Sprite Queen": 1,
+        "Tomb-Raider Barbara": 1,
+        "Twilight Shroud": 1,
+        "Unchecked Power": 1,
+        "Vilemaw": 1
+      }
+    },
+    {
+      "name": "42nd Budapest",
+      "placement": 42,
+      "players": 545,
+      "battlefields": [
+        "Forgotten Monument",
+        "Ripper's Bay",
+        "Sigil of the Storm"
+      ],
+      "runes": [
+        5,
+        7
+      ],
+      "main": {
+        "Astral Heron": 3,
+        "Bellows Breath": 3,
+        "Defy": 3,
+        "Discipline": 3,
+        "Emperor's Divide": 1,
+        "Find Your Center": 3,
+        "Hush": 1,
+        "Last Stand": 1,
+        "Not So Fast": 1,
+        "Premonition": 2,
+        "Retreat": 3,
+        "Scuttle Crab": 3,
+        "Steel Paws": 2,
+        "Temporal Breach": 3,
+        "Thousand-Tailed Watcher": 3,
+        "Time Warp": 1,
+        "Tomb-Raider Barbara": 1,
+        "Vilemaw": 2
+      },
+      "side": {
+        "Consult the Past": 1,
+        "Hush": 1,
+        "Last Stand": 1,
+        "Nasus, Ascended": 1,
+        "Not So Fast": 2,
+        "Pickpocket": 1,
+        "Tomb-Raider Barbara": 1,
+        "Unchecked Power": 1,
+        "Wind Wall": 1
+      }
+    },
+    {
+      "name": "3rd Convergence V",
+      "placement": 3,
+      "players": 269,
+      "battlefields": [
+        "Rockfall Path",
+        "Sigil of the Storm",
+        "Targon's Peak"
+      ],
+      "runes": [
+        6,
+        6
+      ],
+      "main": {
+        "Back Off": 2,
+        "Bellows Breath": 2,
+        "Charm": 1,
+        "Consult the Past": 1,
+        "Defy": 3,
+        "Discipline": 3,
+        "En Garde": 1,
+        "Find Your Center": 3,
+        "Life from Stone": 1,
+        "Lonely Poro": 2,
+        "Ravenbloom Student": 3,
+        "Scuttle Crab": 3,
+        "Stupefy": 3,
+        "Tasty Faefolk": 1,
+        "Temporal Breach": 2,
+        "The Empyrean": 3,
+        "Thousand-Tailed Watcher": 3,
+        "Time Warp": 1,
+        "Twilight Shroud": 1
+      },
+      "side": {
+        "Bellows Breath": 1,
+        "Charm": 1,
+        "Decree of Focus": 1,
+        "Decree of Insight": 1,
+        "Hush": 1,
+        "Tomb-Raider Barbara": 2,
+        "Twilight Shroud": 1,
+        "Unchecked Power": 1,
+        "Vilemaw": 1
+      }
+    },
+    {
+      "name": "6th Convergence V",
+      "placement": 6,
+      "players": 269,
+      "battlefields": [
+        "Forgotten Monument",
+        "Rockfall Path",
+        "Sigil of the Storm"
+      ],
+      "runes": [
+        5,
+        7
+      ],
+      "main": {
+        "Back Off": 1,
+        "Bellows Breath": 3,
+        "Defy": 3,
+        "Discipline": 1,
+        "Find Your Center": 3,
+        "Life from Stone": 3,
+        "Lonely Poro": 3,
+        "Not So Fast": 1,
+        "Retreat": 2,
+        "Scuttle Crab": 3,
+        "Siphoning Strike": 1,
+        "Steel Paws": 3,
+        "Temporal Breach": 3,
+        "The Empyrean": 3,
+        "Thousand-Tailed Watcher": 3,
+        "Time Warp": 1,
+        "Tomb-Raider Barbara": 1,
+        "Whiteflame Protector": 1
+      },
+      "side": {
+        "Decree of Focus": 1,
+        "Decree of Insight": 1,
+        "Hush": 2,
+        "Supernova": 1,
+        "Time Warp": 1,
+        "Turn to Dust": 1,
+        "Twilight Shroud": 2,
+        "Unchecked Power": 1
+      }
+    },
+    {
+      "name": "10th Convergence V",
+      "placement": 10,
+      "players": 269,
+      "battlefields": [
+        "Ripper's Bay",
+        "Rockfall Path",
+        "Ruined Monastery"
+      ],
+      "runes": [
+        5,
+        7
+      ],
+      "main": {
+        "Bellows Breath": 3,
+        "Charm": 1,
+        "Defy": 3,
+        "Discipline": 3,
+        "Find Your Center": 3,
+        "Ravenbloom Student": 3,
+        "Retreat": 3,
+        "Scuttle Crab": 3,
+        "Steel Paws": 3,
+        "Stupefy": 3,
+        "Temporal Breach": 3,
+        "The Empyrean": 3,
+        "Thousand-Tailed Watcher": 3,
+        "Time Warp": 1,
+        "Tomb-Raider Barbara": 1
+      },
+      "side": {
+        "Decree of Focus": 1,
+        "Decree of Insight": 2,
+        "Helm of Suppression": 1,
+        "Hush": 1,
+        "Not So Fast": 1,
+        "Tomb-Raider Barbara": 1,
+        "Twilight Shroud": 1,
+        "Unchecked Power": 1,
+        "Vilemaw": 1
+      }
+    },
+    {
+      "name": "10th Qingdao",
+      "placement": 10,
+      "players": 1240,
+      "battlefields": [
+        "Rockfall Path",
+        "Sigil of the Storm",
+        "Ripper's Bay"
+      ],
+      "runes": [
+        5,
+        7
+      ],
+      "main": {
+        "Steel Paws": 3,
+        "Thousand-Tailed Watcher": 3,
+        "Find Your Center": 3,
+        "Discipline": 3,
+        "Defy": 3,
+        "Temporal Breach": 3,
+        "Bellows Breath": 2,
+        "Life from Stone": 2,
+        "Scuttle Crab": 3,
+        "Not So Fast": 1,
+        "Time Warp": 2,
+        "The Empyrean": 3,
+        "Retreat": 3,
+        "Energy Conduit": 1,
+        "Lonely Poro": 3,
+        "Back Off": 1
+      },
+      "side": {
+        "Hush": 1,
+        "Vilemaw": 1,
+        "Decree of Focus": 1,
+        "Twilight Shroud": 1,
+        "Singularity": 1,
+        "Charm": 1,
+        "Convergent Mutation": 2,
+        "Whiteflame Protector": 1,
+        "Tomb-Raider Barbara": 1
+      }
+    },
+    {
+      "name": "12th Qingdao",
+      "placement": 12,
+      "players": 1240,
+      "battlefields": [
+        "Ripper's Bay",
+        "Sigil of the Storm",
+        "Rockfall Path"
+      ],
+      "runes": [
+        5,
+        7
+      ],
+      "main": {
+        "Steel Paws": 3,
+        "Scuttle Crab": 3,
+        "Strigian Oracle": 2,
+        "Ravenbloom Student": 1,
+        "Thousand-Tailed Watcher": 3,
+        "The Empyrean": 3,
+        "Life from Stone": 2,
+        "Retreat": 2,
+        "Find Your Center": 3,
+        "Defy": 2,
+        "Twilight Shroud": 1,
+        "Bellows Breath": 3,
+        "Charm": 1,
+        "Stupefy": 2,
+        "Discipline": 3,
+        "Temporal Breach": 3,
+        "Back Off": 1,
+        "Time Warp": 1
+      },
+      "side": {
+        "Retreat": 1,
+        "Defy": 1,
+        "Charm": 1,
+        "Not So Fast": 1,
+        "Decree of Focus": 1,
+        "Decree of Insight": 1,
+        "Hush": 1,
+        "Tomb-Raider Barbara": 2,
+        "Vilemaw": 1
+      }
+    }
+  ]
+}

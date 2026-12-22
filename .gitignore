@@ -1,0 +1,25 @@
+# Planning artifacts — never versioned.
+.epic/
+.epico/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Pages saved from riftdecks.com are local input, not part of the repo.
+saved_pages/
+
+# Local settings
+.env
+.claude/settings.local.json
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

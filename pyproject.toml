@@ -1,0 +1,53 @@
+[project]
+name = "riftbound-analytics"
+version = "0.1.0"
+description = "Tournament decklist analysis for the Riftbound TCG: weighted card usage and Monte Carlo ramp simulation."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+# Pinned exactly for reproducible installs; requirements.lock pins the transitive
+# ones too. Project rule: no release younger than 7 days at adoption time
+# (checked 2026-12-22, cutoff 2026-12-15).
+dependencies = [
+    "beautifulsoup4==4.15.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+    # ruff 0.17.8 (2026-12-17) and mypy 2.5.0 (2026-12-16) are inside the 7-day
+    # window; the previous stable releases are used instead.
+    "ruff==0.17.7",
+    "mypy==2.4.1",
+]
+
+[project.scripts]
+riftbound-analytics = "riftbound_analytics.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.12"
+files = ["src"]
+strict = true
+
+# beautifulsoup4 ships no inline types for every module it touches.
+[[tool.mypy.overrides]]
+module = ["bs4.*"]
+ignore_missing_imports = true
